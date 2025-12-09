@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" prefHeight="470.0" prefWidth="341.0" spacing="20.0" style="-fx-background-color: yellow;" styleClass="alert-success" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.savingscalculator.SavingCalculatorController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Label text="Welcome to Savings Calculator!" />
+   <Label text="Item you want to buy: " />
+   <TextField id="itemBuy" fx:id="itemBuy" />
+   <Label text="Item cost: " />
+   <TextField id="itemcost" fx:id="itemCost" />
+   <Label text="Number of months: " />
+   <TextField id="months" fx:id="months" />
+    <Button alignment="CENTER" onAction="#onHelloButtonClick" prefHeight="25.0" prefWidth="84.0" style="-fx-background-color: red;" text="Calculate" />
+
+    <Label fx:id="calculatorText2" alignment="TOP_CENTER" onDragDetected="#onHelloButtonClick" textAlignment="CENTER" />
+   <Button mnemonicParsing="false" onAction="#onResetButtonClick" prefHeight="25.0" prefWidth="103.0" style="-fx-background-color: lightblue;" text=" Reset form" />
+</VBox>
